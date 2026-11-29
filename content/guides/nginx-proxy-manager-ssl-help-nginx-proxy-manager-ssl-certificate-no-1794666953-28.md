@@ -13,26 +13,38 @@ categories:
 category_slug: "reverse-proxy-ssl"
 ---
 
-You have a certificate in Nginx Proxy Manager, but the browser still warns that the connection is not trusted or the handshake fails. This usually means NPM is reaching your self-hosted service over plain HTTP while the browser is being served a certificate that does not match the upstream response, or the proxy host is still forcing HTTPS to a backend that cannot speak TLS.
+You have a certificate in Nginx Proxy Manager, but the browser still warns that the connection is not trusted or the handshake fails. Separate the **browser-to-NPM** TLS layer from the **NPM-to-upstream** proxy layer: an upstream scheme mismatch normally produces a 502/connection error, not a browser certificate warning.
 
-## Check the upstream scheme
+## Check the public certificate and hostname first
 
-Open the proxy host in NPM and look at the scheme for your forwarding destination. If your self-hosted service only listens on HTTP, the scheme must be http, not https. A mismatch here can produce a certificate that exists but is not trusted by the browser because the handshake is interrupted before the certificate is validated. Save the change and wait a few seconds for NPM to reload.
+Confirm the DNS name in the browser resolves to the NPM entry point and that the proxy host has the expected certificate attached. Inspect the certificate the browser actually receives:
 
-## Interpret the result
+```bash
+curl -Iv https://your.domain.example
+```
 
-If the scheme was https and your backend has no valid TLS listener, switching to http should stop the trust error. If the scheme was already http, move on: confirm the certificate is attached to the correct proxy host and that the domain in the browser matches the certificate's common name or SAN exactly.
+Check the subject/SAN contains the hostname, the chain is complete, and the connection reaches NPM (not an older server or a different proxy). If the browser reports a name mismatch, expired certificate, or incomplete chain, fix the public certificate/DNS/proxy-host binding before touching the upstream scheme.
+
+## Then check the upstream separately
+
+Open the proxy host in NPM and check the forwarding scheme and port. If the backend only listens on HTTP, the scheme must be `http`; setting `https` to a non-TLS backend usually causes a 502 or proxy connection error. Test the upstream from the NPM host:
+
+```bash
+curl -Iv http://backend-host:port
+```
+
+Do not use the browser's certificate warning as evidence that the upstream scheme is wrong. The browser never validates the upstream certificate directly; it only sees what NPM serves.
 
 ## Verification test
 
-From a terminal, run: curl -Iv https://your.domain.example. A successful result shows a line like SSL certificate verify ok and an HTTP response from your service. A failure shows certificate verify failed or a handshake error, which points back to the upstream scheme or a hostname mismatch.
+Run the public `curl -Iv` again: it should show a trusted certificate for your hostname and an HTTP response from NPM. Then load the site in a fresh browser profile and confirm the service content. If the public certificate is valid but the page returns 502, diagnose the upstream scheme/port separately. If the certificate is still untrusted, return to the public DNS/certificate/chain checks.
 
 ## Rollback note
 
-If changing the scheme breaks the service, revert to the previous setting and confirm the site loads over HTTP before retrying. For a controlled diagnosis,
+If changing the upstream scheme breaks the service, restore the previous scheme and confirm the site loads over HTTP through NPM before retrying. Keep a note of the original proxy-host settings. For a controlled diagnosis, include the public `curl -Iv` output, the proxy-host scheme/port, and the upstream test result in your request.
+
+Official references: [Nginx HTTPS servers](https://nginx.org/en/docs/http/configuring_https_servers.html) and [proxy_pass](https://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_pass).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
 
 [Ask for help](/#consult).
-
-This one check resolves most cases of **nginx proxy manager ssl certificate not working** when the certificate itself is already issued.
