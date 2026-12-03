@@ -33,8 +33,6 @@ If no value appears, Cloudflare did not accept the record. If a value appears bu
 
 ## Rollback and recovery
 
-If you changed the token or zone, revert to the last working DNS provider entry before retrying, then delete any stale _acme-challenge TXT records in Cloudflare. If the challenge still fails,
+If you changed the token or zone, revert to the last working DNS provider entry before retrying, then delete any stale _acme-challenge TXT records in Cloudflare. If the challenge still fails, [ask for help](/#consult) with the exact NPM log line and the record name.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with the exact NPM log line and the record name.

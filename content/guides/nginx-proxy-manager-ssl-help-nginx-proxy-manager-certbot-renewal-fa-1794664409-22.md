@@ -35,8 +35,6 @@ After correcting the cause, trigger renewal again and watch the log for a succes
 
 If renewal still fails, do not delete the existing certificate. Keep the current certificate in place, revert any DNS or firewall change you made, and retry later. Deleting it removes HTTPS until a new certificate is issued.
 
-If the log remains unclear,
+If the log remains unclear, [ask for help](/#consult) with the exact Certbot error line.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with the exact Certbot error line.

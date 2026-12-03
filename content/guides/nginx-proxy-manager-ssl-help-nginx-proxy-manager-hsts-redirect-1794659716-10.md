@@ -36,8 +36,6 @@ Use a private window or clear HSTS for the site in your browser, then load the h
 
 ## Rollback note
 
-If disabling HSTS breaks another host, re-enable it and instead correct the upstream redirect. Keep a note of the original toggles so you can restore them. For a controlled diagnosis of your **nginx proxy manager hsts redirect** setup,
+If disabling HSTS breaks another host, re-enable it and instead correct the upstream redirect. Keep a note of the original toggles so you can restore them. For a controlled diagnosis of your **nginx proxy manager hsts redirect** setup, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).

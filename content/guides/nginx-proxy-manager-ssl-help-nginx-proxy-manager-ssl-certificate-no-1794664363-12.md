@@ -41,8 +41,6 @@ After fixing the chain, clear your browser cache or use a private window. Visit 
 
 If reissuing the certificate fails, you can revert to the previous certificate in NPM by restoring a backup or using the previous certificate files. Always keep a backup before making changes.
 
-If the issue persists,
+If the issue persists, [ask for help](/#consult) for a controlled diagnosis. Remember, **nginx proxy manager ssl certificate not working** often comes down to an incomplete chain.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) for a controlled diagnosis. Remember, **nginx proxy manager ssl certificate not working** often comes down to an incomplete chain.

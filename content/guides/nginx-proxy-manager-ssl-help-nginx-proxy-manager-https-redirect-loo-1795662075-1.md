@@ -29,8 +29,6 @@ Save the host and open a private window. Request the HTTP URL once and watch the
 
 ## Rollback note
 
-Before changing advanced configuration, copy the existing block somewhere safe. If the site breaks, paste it back and save; NPM reloads the host immediately. For persistent **nginx proxy manager https redirect loop** cases,
+Before changing advanced configuration, copy the existing block somewhere safe. If the site breaks, paste it back and save; NPM reloads the host immediately. For persistent **nginx proxy manager https redirect loop** cases, [ask for help](/#consult) with the redirect chain and your proxy host settings.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with the redirect chain and your proxy host settings.

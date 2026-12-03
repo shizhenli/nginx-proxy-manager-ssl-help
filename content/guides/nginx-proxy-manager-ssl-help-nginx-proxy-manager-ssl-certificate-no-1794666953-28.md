@@ -6,6 +6,7 @@ seo_description: "Your NPM certificate is issued but the browser still shows a t
 keywords:
   - "nginx proxy manager ssl certificate not working"
 date: 2026-11-29T09:01:47+08:00
+lastmod: 2026-11-29T21:23:18+08:00
 publishDate: 2026-11-29T09:01:47+08:00
 draft: false
 categories:

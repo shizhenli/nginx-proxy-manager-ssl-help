@@ -43,8 +43,6 @@ Repeat the same request through the proxy hostname with `curl -v --max-time 300 
 
 ## Roll Back if Needed
 
-If the longer timeout causes hung connections or memory pressure, remove the custom lines and save. NPM reverts to defaults immediately. For persistent tuning,
+If the longer timeout causes hung connections or memory pressure, remove the custom lines and save. NPM reverts to defaults immediately. For persistent tuning, [ask for help](/#consult) before changing more directives.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) before changing more directives.

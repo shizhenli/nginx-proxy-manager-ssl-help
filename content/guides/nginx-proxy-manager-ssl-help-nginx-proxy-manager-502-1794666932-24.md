@@ -29,8 +29,6 @@ From the Nginx Proxy Manager container, run a quick connection test to the upstr
 
 ## Rollback and Recovery
 
-If the change makes things worse, revert to the previous host and port, then restart the proxy host. Keep a note of the working values. If the 502 persists after these checks,
+If the change makes things worse, revert to the previous host and port, then restart the proxy host. Keep a note of the working values. If the 502 persists after these checks, [ask for help](/#consult) with your proxy host settings and container network details.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your proxy host settings and container network details.

@@ -29,8 +29,6 @@ From the NPM container, run the curl command again. A 200 or 302 response means 
 
 ## Rollback and Recovery
 
-If reattaching the network causes issues, disconnect the upstream container with `docker network disconnect <network_name> <upstream_container>` and restore its previous network settings. This **nginx proxy manager 502 after restart** issue is often resolved by ensuring both containers share a network. For guided diagnosis,
+If reattaching the network causes issues, disconnect the upstream container with `docker network disconnect <network_name> <upstream_container>` and restore its previous network settings. This **nginx proxy manager 502 after restart** issue is often resolved by ensuring both containers share a network. For guided diagnosis, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).

@@ -35,8 +35,6 @@ After correcting the address or network, reload the proxy host and request the s
 
 ## Rollback note
 
-If a recent network or compose change caused this, revert that change and restart both containers. Keep a note of the working upstream address before making further edits. For guided diagnosis,
+If a recent network or compose change caused this, revert that change and restart both containers. Keep a note of the working upstream address before making further edits. For guided diagnosis, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).

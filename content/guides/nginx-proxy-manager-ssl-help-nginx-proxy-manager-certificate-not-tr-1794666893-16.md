@@ -29,8 +29,6 @@ From a terminal, run: openssl s_client -connect yourdomain.com:443 -servername y
 
 ## Rollback Note
 
-If a change makes things worse, detach the certificate from the proxy host and save; NPM will fall back to its default certificate so you can retry cleanly. For a guided review,
+If a change makes things worse, detach the certificate from the proxy host and save; NPM will fall back to its default certificate so you can retry cleanly. For a guided review, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).

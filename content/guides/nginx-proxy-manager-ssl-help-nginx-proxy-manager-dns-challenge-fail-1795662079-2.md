@@ -37,8 +37,6 @@ Wait for the TTL on the challenge record, then repeat the dig command until the 
 
 If you changed credentials or DNS settings and issuance still fails, restore the previous provider configuration and remove any stale _acme-challenge TXT records before retrying. Leaving old challenge records in place can cause repeated validation mismatches.
 
-If the provider continues to reject writes after these checks,
+If the provider continues to reject writes after these checks, [ask for help](/#consult) with your provider name and the exact error from the issuance log.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your provider name and the exact error from the issuance log.

@@ -35,8 +35,6 @@ From a terminal, run `curl -I http://your.domain` and `curl -I https://your.doma
 
 If changes make things worse, re-enable the previous upstream redirect setting and save the proxy host again. Keep a note of the original scheme so you can restore it.
 
-If the loop persists after these checks,
+If the loop persists after these checks, [ask for help](/#consult) with your curl output.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your curl output.

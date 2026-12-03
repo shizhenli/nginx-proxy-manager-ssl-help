@@ -29,8 +29,6 @@ Use curl to request the site without following redirects: `curl -I http://yourdo
 
 ## Rollback and Recovery
 
-Before changing headers, note the original Advanced configuration. If the site breaks after your edit, restore that block and save. Then test again with curl. If you cannot isolate the cause,
+Before changing headers, note the original Advanced configuration. If the site breaks after your edit, restore that block and save. Then test again with curl. If you cannot isolate the cause, [ask for help](/#consult) with your curl output and NPM Advanced settings.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your curl output and NPM Advanced settings.

@@ -27,8 +27,6 @@ From a machine outside your network, run: openssl s_client -connect your.domain:
 ## Rollback note
 If editing the chain breaks HTTPS, revert to the previous certificate version in NPM and restart the container. Keep a copy of the working certificate before changes.
 
-If the chain is complete and the SAN matches, the remaining cause is often a stale browser trust store or a client-side exception. For a controlled diagnosis of this **nginx proxy manager certificate not trusted** state,
+If the chain is complete and the SAN matches, the remaining cause is often a stale browser trust store or a client-side exception. For a controlled diagnosis of this **nginx proxy manager certificate not trusted** state, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).

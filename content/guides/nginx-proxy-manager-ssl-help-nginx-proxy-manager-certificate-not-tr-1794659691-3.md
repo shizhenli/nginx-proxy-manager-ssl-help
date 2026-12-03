@@ -37,8 +37,6 @@ Load the site in a private window and inspect the certificate viewer. The common
 
 If you changed the binding and the site breaks, reopen the proxy host, restore the previous certificate selection, and save. Keep a note of the original setting before editing.
 
-If the **nginx proxy manager certificate not trusted** warning persists after these checks,
+If the **nginx proxy manager certificate not trusted** warning persists after these checks, [ask for help](/#consult) with your openssl output and a screenshot of the SSL tab.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your openssl output and a screenshot of the SSL tab.

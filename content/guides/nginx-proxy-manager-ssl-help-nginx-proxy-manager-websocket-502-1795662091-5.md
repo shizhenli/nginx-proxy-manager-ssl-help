@@ -33,8 +33,6 @@ If the Connection header is set to "close" or missing, the upgrade fails. After 
 
 Reload the app and watch the Network tab again. A successful fix shows a 101 Switching Protocols response, and the WS connection stays open. If you still see 502, revert your custom configuration to the previous state and save, then confirm the app loads as before. This rollback prevents leaving the proxy in a broken state while you investigate further.
 
-If the handshake still fails after these checks,
+If the handshake still fails after these checks, [ask for help](/#consult) with your proxy host settings and the exact WebSocket request details.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your proxy host settings and the exact WebSocket request details.

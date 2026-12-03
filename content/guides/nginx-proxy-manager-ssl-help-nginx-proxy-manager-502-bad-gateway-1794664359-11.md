@@ -44,8 +44,6 @@ From the NPM container, rerun the curl command above. A successful HTTP response
 
 ## Rollback and recovery
 
-If the corrected port still fails, revert the Forward Port to its previous value and restart the NPM container. If the 502 persists,
+If the corrected port still fails, revert the Forward Port to its previous value and restart the NPM container. If the 502 persists, [ask for help](/#consult) with the curl output and your proxy host settings.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with the curl output and your proxy host settings.

@@ -29,8 +29,6 @@ From a terminal on the NPM host, run a direct request to the upstream: curl -I h
 
 ## Rollback and Recovery
 
-If the change does not resolve the 502, revert the scheme to its previous value and save. This restores the original state so you can diagnose without compounding the issue. For a guided diagnosis of this **nginx proxy manager 502 bad gateway** scenario,
+If the change does not resolve the 502, revert the scheme to its previous value and save. This restores the original state so you can diagnose without compounding the issue. For a guided diagnosis of this **nginx proxy manager 502 bad gateway** scenario, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).

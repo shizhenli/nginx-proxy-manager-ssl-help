@@ -43,8 +43,6 @@ After correcting the issue, trigger a manual renewal from the SSL Certificates p
 
 If a renewal attempt leaves the certificate in a broken state, use the previous certificate backup from your NPM data volume. Restore it, restart the container, and confirm HTTPS still serves the old valid certificate before investigating further.
 
-If these checks do not isolate the cause,
+If these checks do not isolate the cause, [ask for help](/#consult) with your job log and curl outputs.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your job log and curl outputs.

@@ -42,8 +42,6 @@ A 101 Switching Protocols response means the proxy is forwarding the upgrade. A 
 
 ## Rollback note
 
-If the handshake still fails, revert the Advanced tab to its previous contents and restart the proxy host. Then compare the direct-port test with the proxied test to isolate whether the fault sits in NPM or the service. For a guided review,
+If the handshake still fails, revert the Advanced tab to its previous contents and restart the proxy host. Then compare the direct-port test with the proxied test to isolate whether the fault sits in NPM or the service. For a guided review, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).

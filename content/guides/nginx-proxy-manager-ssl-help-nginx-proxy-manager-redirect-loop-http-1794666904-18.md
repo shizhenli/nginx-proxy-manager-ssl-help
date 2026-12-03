@@ -35,8 +35,6 @@ Clear your browser cache or use a private window. Request the HTTP URL once and 
 
 If the loop persists or the site breaks, remove the added header line and save. The previous configuration returns immediately, so you can test another cause safely.
 
-If the loop continues after this check,
+If the loop continues after this check, [ask for help](/#consult) with your proxy host settings and the redirect chain you observed.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your proxy host settings and the redirect chain you observed.

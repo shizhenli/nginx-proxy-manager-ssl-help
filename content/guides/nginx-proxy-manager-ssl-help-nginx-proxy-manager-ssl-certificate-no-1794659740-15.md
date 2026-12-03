@@ -29,8 +29,6 @@ From a terminal, run openssl s_client -connect yourdomain.com:443 -servername yo
 
 ## Rollback Note
 
-If the site breaks after switching certificates, reopen the SSL tab, reselect the previous certificate, and save to restore service before retrying. For hands-on diagnosis,
+If the site breaks after switching certificates, reopen the SSL tab, reselect the previous certificate, and save to restore service before retrying. For hands-on diagnosis, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).

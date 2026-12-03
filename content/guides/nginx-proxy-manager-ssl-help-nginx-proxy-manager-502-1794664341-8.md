@@ -27,8 +27,6 @@ Enter the NPM container and run `curl -v http://<upstream-host>:<port>/`. A conn
 
 Correct the Forward Port to the listening port, save the host, and reload it. Then request the proxy host URL again. If it still returns 502, recheck the container network and the upstream bind address. If you changed anything and the result worsens, restore the previous port value and restart NPM to return to the last known state before retrying.
 
-If the **nginx proxy manager 502** persists after these checks,
+If the **nginx proxy manager 502** persists after these checks, [ask for help](/#consult) with the curl output and the listening port details.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with the curl output and the listening port details.

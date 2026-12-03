@@ -35,8 +35,6 @@ Use a private window or `curl -vI https://yourdomain.com` and confirm the served
 
 If the new certificate breaks the site, switch the proxy host back to the previous certificate in NPM and save. This restores service while you re-check the renewal.
 
-If these steps do not resolve it,
+If these steps do not resolve it, [ask for help](/#consult) with the openssl output and your NPM certificate details. A controlled **nginx proxy manager certificate renewal** check like this prevents unnecessary reissues.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with the openssl output and your NPM certificate details. A controlled **nginx proxy manager certificate renewal** check like this prevents unnecessary reissues.

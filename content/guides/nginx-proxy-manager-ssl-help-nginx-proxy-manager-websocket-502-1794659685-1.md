@@ -42,8 +42,6 @@ A `101 Switching Protocols` response means the proxy path is fixed. A 502 means 
 
 ## Roll back if needed
 
-If the change breaks normal HTTP traffic, revert the advanced configuration to its previous state and save; NPM reloads the old config immediately. If you're unsure which block caused it,
+If the change breaks normal HTTP traffic, revert the advanced configuration to its previous state and save; NPM reloads the old config immediately. If you're unsure which block caused it, [ask for help](/#consult) before stacking more edits.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) before stacking more edits.

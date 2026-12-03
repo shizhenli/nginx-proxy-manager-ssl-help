@@ -29,8 +29,6 @@ After correcting the binding, reload the proxy host, then rerun the openssl comm
 
 ## Rollback note
 
-If a change breaks access, detach the certificate from the proxy host and reattach the previous working one before further edits. If you need a second set of eyes,
+If a change breaks access, detach the certificate from the proxy host and reattach the previous working one before further edits. If you need a second set of eyes, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).

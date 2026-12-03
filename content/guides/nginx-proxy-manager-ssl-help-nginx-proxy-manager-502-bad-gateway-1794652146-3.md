@@ -29,8 +29,6 @@ From the NPM container, run a request to the upstream: curl -I http://upstream-h
 
 ## Rollback and recovery
 
-If a recent edit caused this, revert the proxy host to its last working forward settings and save. If you cannot recall them, recreate the host with the direct port that works. For a guided diagnosis of your **nginx proxy manager 502 bad gateway** case,
+If a recent edit caused this, revert the proxy host to its last working forward settings and save. If you cannot recall them, recreate the host with the direct port that works. For a guided diagnosis of your **nginx proxy manager 502 bad gateway** case, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).

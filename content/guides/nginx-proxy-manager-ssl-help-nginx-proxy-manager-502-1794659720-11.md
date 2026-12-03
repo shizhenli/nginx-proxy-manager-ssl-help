@@ -33,8 +33,6 @@ Run the same `curl -v` from the NPM container. You should see an HTTP status lin
 
 ## Rollback note
 
-If the service fails to start after changing the bind address, revert to the previous configuration and restart it. If the 502 persists,
+If the service fails to start after changing the bind address, revert to the previous configuration and restart it. If the 502 persists, [ask for help](/#consult) with the curl output and container names.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with the curl output and container names.

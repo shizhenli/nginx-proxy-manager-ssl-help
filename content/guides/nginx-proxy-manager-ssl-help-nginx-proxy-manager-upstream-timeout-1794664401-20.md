@@ -29,8 +29,6 @@ If the upstream is genuinely slow, increase the timeouts in the Advanced tab of 
 
 ## Rollback and Recovery
 
-If increasing timeouts does not help or causes other issues, remove the custom timeout lines and save. NPM will revert to defaults. Then investigate the upstream service's performance directly. For persistent **nginx proxy manager upstream timeout** cases,
+If increasing timeouts does not help or causes other issues, remove the custom timeout lines and save. NPM will revert to defaults. Then investigate the upstream service's performance directly. For persistent **nginx proxy manager upstream timeout** cases, [ask for help](/#consult) with your logs and curl output.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your logs and curl output.

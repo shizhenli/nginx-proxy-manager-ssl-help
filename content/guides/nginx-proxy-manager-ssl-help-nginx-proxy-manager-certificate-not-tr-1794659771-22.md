@@ -29,8 +29,6 @@ After saving, open a private browser window and visit your domain. A valid padlo
 
 ## Rollback note
 
-If changing the upstream scheme breaks the site, revert it immediately and check whether your backend actually requires HTTPS. For persistent cases,
+If changing the upstream scheme breaks the site, revert it immediately and check whether your backend actually requires HTTPS. For persistent cases, [ask for help](/#consult) with your proxy host settings and the openssl output. This **nginx proxy manager certificate not trusted** issue is almost always a scheme or attachment mismatch, not a broken certificate.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your proxy host settings and the openssl output. This **nginx proxy manager certificate not trusted** issue is almost always a scheme or attachment mismatch, not a broken certificate.

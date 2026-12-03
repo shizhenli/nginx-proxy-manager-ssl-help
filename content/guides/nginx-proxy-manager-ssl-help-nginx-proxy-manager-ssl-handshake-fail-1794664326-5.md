@@ -33,8 +33,6 @@ Run the OpenSSL command again. The output should show the full chain ending at a
 
 ## Rollback Note
 
-If a change makes things worse, revert to the previous certificate or disable Force SSL temporarily to regain access, then reapply the fix. For guided diagnosis,
+If a change makes things worse, revert to the previous certificate or disable Force SSL temporarily to regain access, then reapply the fix. For guided diagnosis, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).

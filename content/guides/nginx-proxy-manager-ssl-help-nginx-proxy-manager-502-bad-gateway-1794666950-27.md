@@ -33,8 +33,6 @@ From your workstation, request the proxy host URL and confirm it returns the exp
 
 ## Rollback note
 
-If a configuration change caused the failure, revert the forward hostname and port to the last known working values, save, and retest before making further changes. For guided diagnosis,
+If a configuration change caused the failure, revert the forward hostname and port to the last known working values, save, and retest before making further changes. For guided diagnosis, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).

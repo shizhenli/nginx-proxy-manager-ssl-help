@@ -31,10 +31,8 @@ Fix the hostname or port, save the proxy host, and request the site again. A 200
 
 If a recent edit caused this **nginx proxy manager 502 after restart**, revert the proxy host to its previous forward hostname and port, then save. Keep a note of the working values before changing them again.
 
-If resolution and port checks both pass but the 502 persists,
+If resolution and port checks both pass but the 502 persists, [ask for help](/#consult) with the exact error from the NPM logs.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with the exact error from the NPM logs.
 
 Repeat the same check after a restart and confirm the result twice.

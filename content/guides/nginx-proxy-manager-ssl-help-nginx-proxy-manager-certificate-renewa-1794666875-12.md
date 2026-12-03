@@ -35,8 +35,6 @@ Open an incognito window or use `curl -vI https://yourdomain.com` and inspect th
 
 ## Rollback and Recovery
 
-If you changed settings and trust broke, revert to the previous certificate in NPM's SSL tab and save. Then reapply changes one at a time. For persistent issues after **nginx proxy manager certificate renewal**,
+If you changed settings and trust broke, revert to the previous certificate in NPM's SSL tab and save. Then reapply changes one at a time. For persistent issues after **nginx proxy manager certificate renewal**, [ask for help](/#consult) with your `openssl` output.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your `openssl` output.

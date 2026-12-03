@@ -36,8 +36,6 @@ Run `curl -i -H "Connection: Upgrade" -H "Upgrade: websocket" http://<your-domai
 
 ## Rollback note
 
-If the 502 persists, remove the two header lines you added, save, and restart. Then compare the working direct-port response with the proxied response to isolate whether the fault is in NPM or the service. For a guided diagnosis,
+If the 502 persists, remove the two header lines you added, save, and restart. Then compare the working direct-port response with the proxied response to isolate whether the fault is in NPM or the service. For a guided diagnosis, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).

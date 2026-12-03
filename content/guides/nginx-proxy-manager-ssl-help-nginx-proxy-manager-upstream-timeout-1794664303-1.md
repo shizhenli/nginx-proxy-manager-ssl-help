@@ -31,8 +31,6 @@ Reload the proxy host and repeat the curl test through the public hostname: `cur
 
 If raising timeouts does not help, remove the custom directives to restore defaults, then investigate upstream health and resource limits. Keep a note of the original values so you can revert cleanly.
 
-If the timing still does not add up,
+If the timing still does not add up, [ask for help](/#consult) with your curl output and Advanced config.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your curl output and Advanced config.

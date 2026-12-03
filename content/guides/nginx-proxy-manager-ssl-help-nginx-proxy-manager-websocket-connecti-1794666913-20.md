@@ -36,8 +36,6 @@ Reload the app and watch the browser's developer tools Network tab. A successful
 
 ## Rollback note
 
-If the change makes the site unreachable, remove the custom header lines and save; NPM restores the previous configuration on reload. Keep a copy of the original block before editing. If this **nginx proxy manager websocket connection failed** after several attempts,
+If the change makes the site unreachable, remove the custom header lines and save; NPM restores the previous configuration on reload. Keep a copy of the original block before editing. If this **nginx proxy manager websocket connection failed** after several attempts, [ask for help](/#consult) with your proxy host config and the Network tab result.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your proxy host config and the Network tab result.

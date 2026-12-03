@@ -33,8 +33,6 @@ Look at the first certificate's subject and dates, then confirm the issuer chain
 
 ## Rollback and recovery
 
-If a change makes things worse, reselect the previous certificate on the proxy host and save; NPM will reload the old configuration. Keep a copy of the working fullchain and key before editing. For persistent chain or renewal mismatches,
+If a change makes things worse, reselect the previous certificate on the proxy host and save; NPM will reload the old configuration. Keep a copy of the working fullchain and key before editing. For persistent chain or renewal mismatches, [ask for help](/#consult) with the openssl output and the NPM certificate details so the **nginx proxy manager certificate renewal** can be diagnosed without guesswork.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with the openssl output and the NPM certificate details so the **nginx proxy manager certificate renewal** can be diagnosed without guesswork.

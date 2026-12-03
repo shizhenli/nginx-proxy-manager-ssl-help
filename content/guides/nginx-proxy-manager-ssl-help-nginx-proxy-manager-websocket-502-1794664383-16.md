@@ -40,10 +40,8 @@ A working setup returns `101 Switching Protocols`. A 502 means the headers are s
 
 ## Rollback note
 
-If the 502 persists after adding the headers, remove your custom lines and save. This restores the previous proxy behavior so you can compare results. Then re-add one line at a time to isolate the cause. For a controlled diagnosis of this **nginx proxy manager websocket 502**,
+If the 502 persists after adding the headers, remove your custom lines and save. This restores the previous proxy behavior so you can compare results. Then re-add one line at a time to isolate the cause. For a controlled diagnosis of this **nginx proxy manager websocket 502**, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).
 
 Repeat the same check after a restart and confirm the result twice.

@@ -45,8 +45,6 @@ Open the browser developer tools, go to the Network tab, filter by WS, and reloa
 
 Keep a copy of the previous Advanced configuration. If the page stops loading after your edit, restore that copy and reload before changing anything else.
 
-If the 101 never appears,
+If the 101 never appears, [ask for help](/#consult) with your proxy host settings and the exact close code.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your proxy host settings and the exact close code.

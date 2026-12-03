@@ -39,8 +39,6 @@ Reload the site in a private window. The padlock should appear with the renewed 
 
 Before re-importing, export the working certificate and key. If the new chain breaks HTTPS, restore the previous files and re-select the old certificate so the service stays reachable.
 
-If the chain still fails after these checks,
+If the chain still fails after these checks, [ask for help](/#consult) with the openssl output.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with the openssl output.

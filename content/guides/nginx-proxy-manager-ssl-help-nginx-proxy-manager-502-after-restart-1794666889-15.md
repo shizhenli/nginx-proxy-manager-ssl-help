@@ -34,8 +34,6 @@ After correcting the forward hostname or port, save the proxy host and request t
 
 ## Rollback and recovery
 
-If your changes make things worse, revert the forward hostname and port to their previous values and restart the Nginx Proxy Manager container. This restores the last known configuration while you diagnose further. For a persistent **nginx proxy manager 502 after restart**,
+If your changes make things worse, revert the forward hostname and port to their previous values and restart the Nginx Proxy Manager container. This restores the last known configuration while you diagnose further. For a persistent **nginx proxy manager 502 after restart**, [ask for help](/#consult) with the curl output and network inspect results.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with the curl output and network inspect results.

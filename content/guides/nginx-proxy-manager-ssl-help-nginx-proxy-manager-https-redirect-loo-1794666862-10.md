@@ -33,10 +33,8 @@ Look at the Location header. If it points to https://yourdomain.com and a second
 
 ## Rollback note
 
-If you changed Force SSL or upstream settings and the site breaks, revert the last change in NPM and save. The redirect loop should stop immediately. For persistent cases,
+If you changed Force SSL or upstream settings and the site breaks, revert the last change in NPM and save. The redirect loop should stop immediately. For persistent cases, [ask for help](/#consult) with your curl output.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your curl output.
 
 A single conflicting redirect rule is almost always behind this **nginx proxy manager https redirect loop**.

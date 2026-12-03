@@ -31,10 +31,8 @@ Reload the proxy host and repeat the curl through the proxy: `curl -v --max-time
 
 If the timeout change causes other issues, revert the Advanced field to its previous value and save. The old behavior returns immediately.
 
-If the upstream is slow because of its own load, fix that service rather than extending timeouts indefinitely. For a deeper review of your NPM configuration,
+If the upstream is slow because of its own load, fix that service rather than extending timeouts indefinitely. For a deeper review of your NPM configuration, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).
 
 A measured **nginx proxy manager upstream timeout** adjustment, based on real response times, restores expected behavior without masking a failing backend.

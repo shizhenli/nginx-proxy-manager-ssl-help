@@ -29,11 +29,9 @@ Run this from your server: dig TXT _acme-challenge.example.com +short. If you se
 
 ## Rollback and Recovery
 
-If you changed the API token or zone settings, revert to the previous token and re-run the certificate request. If the certificate is stuck, delete the failed request in Nginx Proxy Manager and start fresh. For persistent issues with the **nginx proxy manager cloudflare dns api**,
+If you changed the API token or zone settings, revert to the previous token and re-run the certificate request. If the certificate is stuck, delete the failed request in Nginx Proxy Manager and start fresh. For persistent issues with the **nginx proxy manager cloudflare dns api**, [ask for help](/#consult) with your logs.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your logs.
 
 ## Verification Test
 

@@ -37,8 +37,6 @@ A 403 or success:false response confirms the token is the problem. A 200 with re
 
 ## Recovery Note
 
-If you changed the token, re-enter it in NPM and save before retrying. If a certificate request is stuck, delete the pending request in NPM and start a new one; do not keep retrying the same failed job. For persistent **nginx proxy manager cloudflare dns api** errors,
+If you changed the token, re-enter it in NPM and save before retrying. If a certificate request is stuck, delete the pending request in NPM and start a new one; do not keep retrying the same failed job. For persistent **nginx proxy manager cloudflare dns api** errors, [ask for help](/#consult) with your token scope and dig output.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your token scope and dig output.

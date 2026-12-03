@@ -27,8 +27,6 @@ From a terminal outside your browser, run: openssl s_client -connect yourdomain.
 
 If you recently changed the certificate or proxy host settings, revert to the previous working certificate in NPM and re-test. Keep a note of the original configuration so you can restore it if a new chain breaks trust.
 
-If these checks do not resolve your **nginx proxy manager ssl handshake failed** error,
+If these checks do not resolve your **nginx proxy manager ssl handshake failed** error, [ask for help](/#consult) with your openssl output and certificate details.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your openssl output and certificate details.

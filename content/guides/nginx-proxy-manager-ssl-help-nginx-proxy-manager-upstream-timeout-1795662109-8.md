@@ -33,8 +33,6 @@ Run `time curl -I https://your-domain/` from outside. A 200 response within the 
 
 ## Rollback note
 
-If the change causes other routes to hang, restore the previous Advanced configuration and save. For deeper diagnosis,
+If the change causes other routes to hang, restore the previous Advanced configuration and save. For deeper diagnosis, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).

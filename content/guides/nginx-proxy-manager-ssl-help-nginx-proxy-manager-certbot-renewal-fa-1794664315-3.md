@@ -37,8 +37,6 @@ The notAfter date should now be in the future. If it is unchanged, the renewal d
 
 ## Rollback and recovery
 
-If you changed DNS or firewall rules, restore the previous settings before retrying. Do not delete the existing certificate until a new one is issued; NPM keeps the old certificate active if renewal fails. If the log still shows a challenge failure after these checks,
+If you changed DNS or firewall rules, restore the previous settings before retrying. Do not delete the existing certificate until a new one is issued; NPM keeps the old certificate active if renewal fails. If the log still shows a challenge failure after these checks, [ask for help](/#consult) with the exact log line.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with the exact log line.

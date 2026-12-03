@@ -35,8 +35,6 @@ After any change, run the openssl command again. A successful result shows `Veri
 
 If a change breaks access, revert to the previous certificate or proxy host settings in NPM and restart the container. Keep a note of the original configuration before editing.
 
-If the **nginx proxy manager ssl handshake failed** error persists after these checks,
+If the **nginx proxy manager ssl handshake failed** error persists after these checks, [ask for help](/#consult) with your openssl output and NPM logs.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your openssl output and NPM logs.

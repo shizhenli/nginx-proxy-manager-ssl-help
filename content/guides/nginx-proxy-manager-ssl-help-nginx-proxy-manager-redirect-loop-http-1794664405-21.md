@@ -37,8 +37,6 @@ Clear the browser cache or use a private window, then load the site over HTTP on
 
 ## Rollback Note
 
-If changes make things worse, disable Force SSL in the proxy host, save, and retest over HTTP. Restore your previous settings before continuing. This **nginx proxy manager redirect loop https** issue is usually one conflicting redirect, not a broken certificate. If the loop persists after these checks,
+If changes make things worse, disable Force SSL in the proxy host, save, and retest over HTTP. Restore your previous settings before continuing. This **nginx proxy manager redirect loop https** issue is usually one conflicting redirect, not a broken certificate. If the loop persists after these checks, [ask for help](/#consult) with your curl output.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your curl output.

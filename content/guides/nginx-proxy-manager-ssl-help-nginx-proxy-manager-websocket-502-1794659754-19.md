@@ -31,12 +31,8 @@ Use `curl -i -H "Connection: Upgrade" -H "Upgrade: websocket" http://<your-domai
 
 If the change makes things worse, revert the Advanced block to its previous content and restart. Keep a copy of the original configuration before editing.
 
-If the 101 test still fails,
+If the 101 test still fails, [ask for help](/#consult) with your curl output and proxy host settings.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your curl output and proxy host settings.
-
-Repeat the same check after a restart and confirm the result twice.
 
 Repeat the same check after a restart and confirm the result twice.

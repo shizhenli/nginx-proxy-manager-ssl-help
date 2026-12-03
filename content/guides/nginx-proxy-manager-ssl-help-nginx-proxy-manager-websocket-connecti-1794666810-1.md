@@ -31,8 +31,6 @@ Reload the app in a browser, open DevTools, and watch the Network tab for the We
 
 If a recent change caused this, revert the proxy host to its previous configuration and save. Keep a note of the working settings before retesting.
 
-If the handshake still fails after these checks,
+If the handshake still fails after these checks, [ask for help](/#consult) with your proxy host settings and the curl output.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your proxy host settings and the curl output.

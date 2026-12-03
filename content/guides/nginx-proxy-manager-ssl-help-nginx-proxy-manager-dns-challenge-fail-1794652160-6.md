@@ -29,8 +29,6 @@ After correcting credentials, retry the certificate. A successful run will show 
 
 ## Rollback and Recovery
 
-If you changed DNS settings or API keys and need to revert, restore your previous credentials and delete any orphaned _acme-challenge TXT records to avoid conflicts. If the certificate still fails,
+If you changed DNS settings or API keys and need to revert, restore your previous credentials and delete any orphaned _acme-challenge TXT records to avoid conflicts. If the certificate still fails, [ask for help](/#consult) with your logs for a targeted review.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your logs for a targeted review.

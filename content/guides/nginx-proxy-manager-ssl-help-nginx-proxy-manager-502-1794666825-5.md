@@ -25,14 +25,8 @@ From inside the NPM container, run `docker exec -it <npm_container> curl -I http
 
 ## Rollback and Recovery
 
-If the change breaks other services, revert the forward hostname to its previous value and restart NPM. Keep a note of the working hostname and network for future restarts. For persistent issues,
+If the change breaks other services, revert the forward hostname to its previous value and restart NPM. Keep a note of the working hostname and network for future restarts. For persistent issues, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).
-
-Repeat the same check after a restart and confirm the result twice.
-
-Repeat the same check after a restart and confirm the result twice.
 
 Repeat the same check after a restart and confirm the result twice.

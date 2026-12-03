@@ -29,8 +29,6 @@ Run a manual DNS query after NPM creates the challenge record: dig TXT _acme-cha
 
 ## Rollback and Recovery
 
-If you changed token permissions and issuance now fails differently, revert to the previous token and confirm the old error returns. Delete any stale _acme-challenge TXT records in Cloudflare before retrying, then reissue. For persistent API errors with the **nginx proxy manager cloudflare dns api**,
+If you changed token permissions and issuance now fails differently, revert to the previous token and confirm the old error returns. Delete any stale _acme-challenge TXT records in Cloudflare before retrying, then reissue. For persistent API errors with the **nginx proxy manager cloudflare dns api**, [ask for help](/#consult) with your sanitized logs.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with your sanitized logs.

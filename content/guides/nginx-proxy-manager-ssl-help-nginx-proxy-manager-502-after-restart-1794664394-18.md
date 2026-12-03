@@ -51,8 +51,6 @@ From the NPM container, run `curl -I http://<forward_host>:<forward_port>`. A 20
 
 If connecting networks breaks other services, disconnect the upstream with `docker network disconnect <npm_network> <upstream_container>` and restore the previous network configuration. Then revisit the forward hostname and port before making further changes.
 
-If the 502 persists after these steps,
+If the 502 persists after these steps, [ask for help](/#consult) with the output of the connectivity tests.
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult) with the output of the connectivity tests.

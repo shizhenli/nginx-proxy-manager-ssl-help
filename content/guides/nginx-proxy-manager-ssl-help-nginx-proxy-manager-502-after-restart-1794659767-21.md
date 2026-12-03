@@ -29,8 +29,6 @@ Request the proxy host with `curl -I https://<your-domain>` and confirm a 200 or
 
 ## Rollback note
 
-If the toggle does not help, revert the proxy host to its previous forward hostname and port, then restart NPM once more before further changes. This **nginx proxy manager 502 after restart** pattern usually clears once the health check is refreshed. For guided diagnosis,
+If the toggle does not help, revert the proxy host to its previous forward hostname and port, then restart NPM once more before further changes. This **nginx proxy manager 502 after restart** pattern usually clears once the health check is refreshed. For guided diagnosis, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).

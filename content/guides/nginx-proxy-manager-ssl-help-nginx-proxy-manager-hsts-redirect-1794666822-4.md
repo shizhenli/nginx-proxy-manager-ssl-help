@@ -29,8 +29,6 @@ Use curl -I -L --max-redirs 5 https://your.domain and read the status codes. A h
 
 ## Rollback and recovery
 
-Before changing headers, export or screenshot the proxy host settings. If the site breaks, re-enable Force SSL and remove any custom HSTS header you added, then save. Clear the browser's HSTS entry for the domain only if you must test over HTTP again. For a controlled diagnosis of your **nginx proxy manager hsts redirect** setup,
+Before changing headers, export or screenshot the proxy host settings. If the site breaks, re-enable Force SSL and remove any custom HSTS header you added, then save. Clear the browser's HSTS entry for the domain only if you must test over HTTP again. For a controlled diagnosis of your **nginx proxy manager hsts redirect** setup, [ask for help](/#consult).
 
 ![A laptop displaying proxy host settings and a browser HTTPS test](/images/service-detail-960.webp "Nginx Proxy Manager host and certificate verification")
-
-[Ask for help](/#consult).
