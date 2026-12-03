@@ -1,7 +1,7 @@
 ---
 title: "Nginx Proxy Manager Redirect Loop HTTPS: Isolate the Redirect Source"
 description: "Browser stuck in an HTTP/HTTPS redirect loop behind Nginx Proxy Manager? Follow these checks to isolate the redirect source and restore normal access."
-seo_title: "Nginx Proxy Manager Redirect Loop HTTPS: Fix Too Many Redirects"
+seo_title: "Nginx Proxy Manager Redirect Loop HTTPS: Isolate the Redirect Source"
 seo_description: "Browser stuck in an HTTP/HTTPS redirect loop behind Nginx Proxy Manager? Follow these checks to isolate the redirect source and restore normal access."
 keywords:
   - "nginx proxy manager redirect loop https"

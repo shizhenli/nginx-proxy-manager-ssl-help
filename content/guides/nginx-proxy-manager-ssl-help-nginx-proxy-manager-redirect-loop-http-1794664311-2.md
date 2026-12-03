@@ -1,7 +1,7 @@
 ---
 title: "Nginx Proxy Manager Redirect Loop HTTPS: Stop the Browser Bounce"
 description: "Browser stuck in an HTTP to HTTPS redirect loop on Nginx Proxy Manager? Follow these checks to isolate the cause and restore normal HTTPS access."
-seo_title: "Nginx Proxy Manager Redirect Loop HTTPS: Fix Too Many Redirects"
+seo_title: "Nginx Proxy Manager Redirect Loop HTTPS: Stop the Browser Bounce"
 seo_description: "Browser stuck in an HTTP to HTTPS redirect loop on Nginx Proxy Manager? Follow these checks to isolate the cause and restore normal HTTPS access."
 keywords:
   - "nginx proxy manager redirect loop https"

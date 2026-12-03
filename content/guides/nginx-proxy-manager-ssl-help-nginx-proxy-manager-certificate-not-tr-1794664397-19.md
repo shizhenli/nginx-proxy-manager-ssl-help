@@ -1,7 +1,7 @@
 ---
 title: "Nginx Proxy Manager Certificate Not Trusted: The Missing Chain Check"
 description: "Certificate issued but browser still distrusts it? Check the intermediate chain in NPM, verify with openssl, and roll back safely."
-seo_title: "Nginx Proxy Manager Certificate Not Trusted: Fix the Chain"
+seo_title: "Nginx Proxy Manager Certificate Not Trusted: The Missing Chain Check"
 seo_description: "Certificate issued but browser still distrusts it? Check the intermediate chain in NPM, verify with openssl, and roll back safely."
 keywords:
   - "nginx proxy manager certificate not trusted"

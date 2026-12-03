@@ -1,7 +1,7 @@
 ---
 title: "Cloudflare DNS API Challenge Fails in Nginx Proxy Manager: Fix the TXT Record Rejection"
 description: "Certificate issuance stops at DNS validation because Cloudflare never accepts the TXT record. Check API token permissions, zone ID, and propagation, then verify with a DNS lookup."
-seo_title: "Nginx Proxy Manager Cloudflare DNS API: Fix TXT Record Rejection"
+seo_title: "Cloudflare DNS API Challenge Fails in Nginx Proxy Manager: Fix the TXT Record Rejection"
 seo_description: "Certificate issuance stops at DNS validation because Cloudflare never accepts the TXT record. Check API token permissions, zone ID, and propagation, then verify with a DNS lookup."
 keywords:
   - "nginx proxy manager cloudflare dns api"

@@ -1,7 +1,7 @@
 ---
 title: "Nginx Proxy Manager 502 After Restart: Verify the Upstream Container Network"
 description: "Troubleshoot a 502 error after restarting Nginx Proxy Manager when your upstream service is running on its direct port. Check container network connectivity and fix the proxy host."
-seo_title: "Nginx Proxy Manager 502 After Restart: Fix Upstream Network"
+seo_title: "Nginx Proxy Manager 502 After Restart: Verify the Upstream Container Network"
 seo_description: "Troubleshoot a 502 error after restarting Nginx Proxy Manager when your upstream service is running on its direct port. Check container network connectivity and fix the proxy host."
 keywords:
   - "nginx proxy manager 502"

@@ -1,7 +1,7 @@
 ---
 title: "Nginx Proxy Manager 502 After Restart: When the Upstream Container Network Is the Culprit"
 description: "Proxy host returns 502 after restart even though the upstream service runs on its direct port. Check the Docker network and restore the expected outcome with a controlled diagnosis."
-seo_title: "Nginx Proxy Manager 502 After Restart: Fix Upstream Network"
+seo_title: "Nginx Proxy Manager 502 After Restart: When the Upstream Container Network Is the Culprit"
 seo_description: "Proxy host returns 502 after restart even though the upstream service runs on its direct port. Check the Docker network and restore the expected outcome with a controlled diagnosis."
 keywords:
   - "nginx proxy manager 502 after restart"

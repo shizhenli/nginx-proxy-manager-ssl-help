@@ -1,7 +1,7 @@
 ---
 title: "Nginx Proxy Manager SSL Handshake Failed: When the Certificate Exists but the Browser Still Distrusts It"
 description: "Troubleshoot nginx proxy manager ssl handshake failed when the certificate is issued but the browser still shows a trust error. Step-by-step checks and verification."
-seo_title: "Nginx Proxy Manager SSL Handshake Failed: Fix Browser Trust"
+seo_title: "Nginx Proxy Manager SSL Handshake Failed: When the Certificate Exists but the Browser Still Distrusts It"
 seo_description: "Troubleshoot nginx proxy manager ssl handshake failed when the certificate is issued but the browser still shows a trust error. Step-by-step checks and verification."
 keywords:
   - "nginx proxy manager ssl handshake failed"

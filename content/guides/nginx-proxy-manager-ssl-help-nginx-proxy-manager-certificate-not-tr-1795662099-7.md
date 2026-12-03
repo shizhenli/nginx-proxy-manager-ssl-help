@@ -1,7 +1,7 @@
 ---
 title: "Nginx Proxy Manager Certificate Not Trusted: Check the Chain Before You Reissue"
 description: "Certificate exists in NPM but the browser still shows a trust error? Check the served chain, verify with OpenSSL, and roll back safely."
-seo_title: "Nginx Proxy Manager Certificate Not Trusted: Fix the Chain"
+seo_title: "Nginx Proxy Manager Certificate Not Trusted: Check the Chain Before You Reissue"
 seo_description: "Certificate exists in NPM but the browser still shows a trust error? Check the served chain, verify with OpenSSL, and roll back safely."
 keywords:
   - "nginx proxy manager certificate not trusted"

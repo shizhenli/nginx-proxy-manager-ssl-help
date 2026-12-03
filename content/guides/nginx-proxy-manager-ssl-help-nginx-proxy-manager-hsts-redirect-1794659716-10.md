@@ -1,7 +1,7 @@
 ---
 title: "Nginx Proxy Manager HSTS Redirect: Stop the HTTP/HTTPS Loop"
 description: "Troubleshoot an nginx proxy manager hsts redirect loop causing too many redirects. Check HSTS headers, force SSL settings, and verify with curl."
-seo_title: "Nginx Proxy Manager HSTS Redirect Loop: Fix Too Many Redirects"
+seo_title: "Nginx Proxy Manager HSTS Redirect: Stop the HTTP/HTTPS Loop"
 seo_description: "Troubleshoot an nginx proxy manager hsts redirect loop causing too many redirects. Check HSTS headers, force SSL settings, and verify with curl."
 keywords:
   - "nginx proxy manager hsts redirect"

@@ -1,7 +1,7 @@
 ---
 title: "Nginx Proxy Manager HSTS Redirect: Break the HTTP-to-HTTPS Loop"
 description: "Stuck in an HTTP to HTTPS redirect loop with HSTS in Nginx Proxy Manager? Check the scheme header, interpret results, and verify the fix with one curl test."
-seo_title: "Nginx Proxy Manager HSTS Redirect Loop: Fix Too Many Redirects"
+seo_title: "Nginx Proxy Manager HSTS Redirect: Break the HTTP-to-HTTPS Loop"
 seo_description: "Stuck in an HTTP to HTTPS redirect loop with HSTS in Nginx Proxy Manager? Check the scheme header, interpret results, and verify the fix with one curl test."
 keywords:
   - "nginx proxy manager hsts redirect"

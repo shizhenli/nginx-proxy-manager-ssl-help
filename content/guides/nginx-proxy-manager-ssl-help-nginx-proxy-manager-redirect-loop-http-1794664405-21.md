@@ -1,7 +1,7 @@
 ---
 title: "Nginx Proxy Manager Redirect Loop HTTPS: Isolate the Redirect Before You Change Anything"
 description: "Browser bouncing between HTTP and HTTPS in Nginx Proxy Manager? Run one controlled check to isolate the redirect loop before changing settings."
-seo_title: "Nginx Proxy Manager Redirect Loop HTTPS: Fix Too Many Redirects"
+seo_title: "Nginx Proxy Manager Redirect Loop HTTPS: Isolate the Redirect Before You Change Anything"
 seo_description: "Browser bouncing between HTTP and HTTPS in Nginx Proxy Manager? Run one controlled check to isolate the redirect loop before changing settings."
 keywords:
   - "nginx proxy manager redirect loop https"

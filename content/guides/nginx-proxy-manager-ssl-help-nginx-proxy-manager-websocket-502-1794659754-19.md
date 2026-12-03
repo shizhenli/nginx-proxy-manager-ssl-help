@@ -1,7 +1,7 @@
 ---
 title: "Nginx Proxy Manager WebSocket 502 After Restart: Check the Upgrade Header"
 description: "Fix a 502 after restart when your upstream service runs fine on its direct port. Check the WebSocket Upgrade header in Nginx Proxy Manager and verify with a controlled test."
-seo_title: "Nginx Proxy Manager WebSocket 502 After Restart: Fix the Upgrade Header"
+seo_title: "Nginx Proxy Manager WebSocket 502 After Restart: Check the Upgrade Header"
 seo_description: "Fix a 502 after restart when your upstream service runs fine on its direct port. Check the WebSocket Upgrade header in Nginx Proxy Manager and verify with a controlled test."
 keywords:
   - "nginx proxy manager websocket 502"

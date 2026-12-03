@@ -1,7 +1,7 @@
 ---
 title: "Nginx Proxy Manager Certificate Renewal: When the Browser Still Distrusts It"
 description: "Certificate exists in NPM but browser shows trust or handshake error. Follow these checks to diagnose the renewal mismatch and restore trust."
-seo_title: "Nginx Proxy Manager Certificate Renewal: Browser Still Distrusts It?"
+seo_title: "Nginx Proxy Manager Certificate Renewal: When the Browser Still Distrusts It"
 seo_description: "Certificate exists in NPM but browser shows trust or handshake error. Follow these checks to diagnose the renewal mismatch and restore trust."
 keywords:
   - "nginx proxy manager certificate renewal"

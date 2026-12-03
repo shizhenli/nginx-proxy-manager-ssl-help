@@ -1,7 +1,7 @@
 ---
 title: "Cloudflare DNS API Token Rejected During NPM DNS Challenge"
 description: "Troubleshoot Nginx Proxy Manager Cloudflare DNS API certificate issuance when DNS validation stalls and the TXT record is never accepted."
-seo_title: "Nginx Proxy Manager Cloudflare DNS API: Fix TXT Record Rejection"
+seo_title: "Cloudflare DNS API Token Rejected During NPM DNS Challenge"
 seo_description: "Troubleshoot Nginx Proxy Manager Cloudflare DNS API certificate issuance when DNS validation stalls and the TXT record is never accepted."
 keywords:
   - "nginx proxy manager cloudflare dns api"
