@@ -1,13 +1,13 @@
 ---
 title: "Nginx Proxy Manager SSL Handshake Failed: Chain, SNI, TLS Checks"
 description: "Diagnose an Nginx Proxy Manager SSL handshake failure when the certificate exists: check chain order, SNI, TLS versions, and proxy host bindings."
-seo_title: "Nginx Proxy Manager SSL Handshake Failed: Chain, SNI, and TLS Checks"
+seo_title: "Nginx Proxy Manager SSL Handshake Failed: SNI & TLS Fix"
 seo_description: "Diagnose an Nginx Proxy Manager SSL handshake failure when the certificate exists: check chain order, SNI, TLS versions, and proxy host bindings."
 keywords:
   - "nginx proxy manager ssl handshake failed"
 date: "2026-11-17T08:03:33+08:00"
 publishDate: "2026-11-17T08:03:33+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Reverse Proxy & SSL"

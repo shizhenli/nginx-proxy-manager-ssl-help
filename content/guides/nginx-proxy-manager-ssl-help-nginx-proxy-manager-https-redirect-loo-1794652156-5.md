@@ -1,13 +1,13 @@
 ---
 title: "Nginx Proxy Manager HTTPS Redirect Loop: Find the Second Redirect"
 description: "Trace the second redirect behind an Nginx Proxy Manager HTTPS loop, fix it safely, and verify one clean 200 response before closing the ticket."
-seo_title: "Nginx Proxy Manager HTTPS Redirect Loop: Trace the Second Redirect"
+seo_title: "Nginx Proxy Manager HTTPS Redirect Loop: Fix Double Hop"
 seo_description: "Trace the second redirect behind an Nginx Proxy Manager HTTPS loop, fix it safely, and verify one clean 200 response before closing the ticket."
 keywords:
   - "nginx proxy manager https redirect loop"
 date: "2026-11-14T19:23:55+08:00"
 publishDate: "2026-11-14T19:23:55+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Reverse Proxy & SSL"
